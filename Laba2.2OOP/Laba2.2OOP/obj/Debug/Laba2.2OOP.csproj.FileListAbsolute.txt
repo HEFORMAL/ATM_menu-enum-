@@ -1,0 +1,7 @@
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\bin\Debug\Laba2.2OOP.exe.config
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\bin\Debug\Laba2.2OOP.exe
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\bin\Debug\Laba2.2OOP.pdb
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\obj\Debug\Laba2.2OOP.csproj.AssemblyReference.cache
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\obj\Debug\Laba2.2OOP.csproj.CoreCompileInputs.cache
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\obj\Debug\Laba2.2OOP.exe
+C:\Users\SEMEN\source\repos\Laba2.2OOP\Laba2.2OOP\obj\Debug\Laba2.2OOP.pdb
